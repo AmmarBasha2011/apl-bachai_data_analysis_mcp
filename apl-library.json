@@ -1,9 +1,9 @@
 {
   "name": "bachai_data_analysis_mcp",
   "package": "bachai-data-analysis-mcp",
-  "version": "1.0.0",
-  "title": "مكتبة bachai_data_analysis_mcp — مكتبة main للغة APL للغة APL",
-  "description": "مكتبة main للغة APL. كلمات عربية للغة APL تلف حزمة main.",
+  "version": "1.0.1",
+  "title": "مكتبة bachai_data_analysis_mcp للغة APL",
+  "description": "مكتبة main للغة APL. كلمات عربية للغة APL تلف حزمة Python الحقيقية main.",
   "entry": "bachai_data_analysis_mcp_funcs.py",
   "license": "PSF-2.0",
   "python": ">=3.9",
